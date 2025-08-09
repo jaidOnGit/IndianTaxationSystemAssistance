@@ -1,0 +1,17 @@
+admin_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaW4iLCJleHAiOjE3NTQ3MTk4MjR9.LLojREbWJeq7r-zf3b8M7hIWJmAsnqp0wM8MpX4ImRk
+app_dir: Application
+auto_clear_rotation: true
+clear_pycache: true
+fernet_key: donnotsharehherewhilemaintainingtogit=
+host: 127.0.0.1
+jwt_secret: secret
+main_module: main
+port: 8000
+python_path: Application/venv/Scripts/python.exe
+python_paths:
+- Application
+- Application/database
+- Application/models
+- Application/utils
+- Modules
+rotation_clear_hours: 24

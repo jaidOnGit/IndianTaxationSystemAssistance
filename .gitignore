@@ -1,0 +1,8 @@
+/Application/venv/
+/Application/__pycache__/
+/Application/database/__pycache__/
+/Application/database/models/__pycache__/
+/Application/utils/__pycache__/
+/Application/secure_data/*.db
+/Application/secure_data/delete_record_rotation/*.pdf
+/other_secret.txt
